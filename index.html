@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Order summary card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 0.6875rem;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body class="flex flex-col items-center justify-center h-screen w-40% m-auto rounded-lg bg-[url('./images/pattern-background-desktop.svg')] bg-cover bg-no-repeat">
+  <div class="flex flex-col justify-between items-center justify-center bg-white w-full max-w-[450px] m-auto rounded-lg pt-0 border-grey-300 pb-10 border-rounded">
+
+    <img src="images\illustration-hero.svg" alt="">
+    <div class="text-3xl font-bold mb-10 mt-5 text-center">Order Summary</div>
+
+    <div class="text-center mb-10">You can now listen to millions of songs,<br> audiobooks, and podcasts on any devicebr
+      anywhere you like!
+    </div>
+
+    <div class="mb-10 flex flex-row justify-between items-center border w-[90%] p-2 rounded-lg bg-blue-50 px-5">
+      <img src="images\icon-music.svg" class="animate-spin">
+      <p class="font-bold"> Annual Plan <br>$59.99/year</p>
+      <button class="underline text-clifford"> Change</button>
+    </div>
+
+    <button class=" mb-5 rounded-x1 border-rounded mr- 400 rounded-lg py-4 w-full text-white font-bold shadow-x1 bg-purple-900">Proceed to Payment</button>
+
+    <div class="text-center text-2xl font- font-bold weight-100">Cancel Order</div>
+
+  </div>  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>
+</body>
+
+</html>
